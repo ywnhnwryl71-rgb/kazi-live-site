@@ -19,7 +19,7 @@ const discord = createDiscord({
 });
 startTikTok({
   username: env.TIKTOK_USERNAME || 'yonatan.co.il',
-  signApiKey: env.EULER_API_KEY,
+  apiKey: env.EULER_API_KEY?.trim(),
   store,
 });
 

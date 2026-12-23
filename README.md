@@ -15,7 +15,7 @@
 | `TIKTOK_USERNAME` | לא | ברירת מחדל: `yonatan.co.il` |
 | `DISCORD_INVITE` | לא | ברירת מחדל: `N8FF58YEH` |
 | `GUILD_ID` | לא | מזוהה לבד מההזמנה |
-| `EULER_API_KEY` | לא | מפתח מ-eulerstream.com, אם מופיעות בלוג שגיאות של מגבלת בקשות |
+| `EULER_API_KEY` | בשביל הלייב | מפתח חינמי מ-eulerstream.com. בלעדיו אין צופים ואין תרומות |
 
 הטוקן נכנס רק ל-Environment. לא לכתוב אותו בקוד, ב-GitHub או בצ'אט.
 
